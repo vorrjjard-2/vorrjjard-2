@@ -6,7 +6,7 @@ Hello! I’m a machine learning engineer & enthusiast, hoping to leverage the po
 
 ## 📫 Connect
 - [LinkedIn](https://www.linkedin.com/in/ruben-saulog/)  
-- [my portfolio](https://ravnet.vercel.app/projects)
+- [my portfolio](https://ravnet.vercel.app)
 
 ---
 

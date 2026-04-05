@@ -15,10 +15,10 @@
 - deep learning internals from scratch (micrograd)
 - model components (like [word2vec](https://github.com/vorrjjard-2/word2vec))
 
-*I'm always learning. Let's chat soon!*
+* Let's chat soon!*
 
 ---
-- [ravisite.dev](https://ravnet.vercel.app) --> my portfolio!
+- [ravisite.dev](https://ravnet.vercel.app) --> my portfolio! (still working on the name)
 - [linkedin](https://www.linkedin.com/in/ruben-saulog/) --> my formal work profile
 - [other links coming soon]
 

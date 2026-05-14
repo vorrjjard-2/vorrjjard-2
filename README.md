@@ -1,25 +1,16 @@
 # Ruben Saulog
+**Call me Ravi.** I'm an ML engineer focused on mechanistic interpretability. Building towards a career with alignment research.
 
+**What I work on.** I've explored a variety of fields, although I'm mainly focused on mech interp at the moment. Recent work:
+- **Mechanistic interpretability** — currently studying how small transformers represent recurrence (Fibonacci-style sequence prediction). [mechinterp-minis](https://github.com/vorrjjard-2/mechinterp-minis) collects linear probes and other small experiments.
+- **Independent / Lab Research** - also working in my uni's laboratory exploring both diagnosis and interpretability directions for tuberculosis diagnosis in Philippine hospitals. [tb-classifier](https://github.com/vorrjjard-2/tb-classifier)
+- **Earlier** — time series forecasting with Temporal Fusion Transformers (demand sensing with Shopee).
 
-
-**Hello, you can call me Ravi.** I'm an aspiring ML engineer who builds end to end pipelines with Python and Pytorch. The goal is to contribute to top-tier research globally. 
-
-**I like fiddling around with things.** I try to keep my github like a sort of laboratory with a bunch of different projects around in development. Some of my work in the past consisted of :
-
-- time series forecasting (demand sensing)
-- Temporal Fusion Transformers
-- computer vision (YOLOv3, ViT)
-
-**Most of my Github repos are personal projects**. I try to keep a nice variety of projects to help with my learning. The projects are usually : 
-- paper implementations (paperswithcode)
-- deep learning internals from scratch (micrograd)
-- model components (like [word2vec](https://github.com/vorrjjard-2/word2vec))
-
-* Let's chat soon!*
+**Currently:** 
+- self learning mech-interp!
+- working on some projects with ALIVE! (Ateneo's Computer Vision Lab)
+- building a home-lab setup to train and test models locally.
 
 ---
-- [ravisite.dev](https://ravnet.vercel.app) --> my portfolio! (still working on the name)
-- [linkedin](https://www.linkedin.com/in/ruben-saulog/) --> my formal work profile
-- [other links coming soon]
-
-
+- [ravnet.vercel.app](https://ravnet.vercel.app) — portfolio
+- [LinkedIn](https://www.linkedin.com/in/ruben-saulog/)

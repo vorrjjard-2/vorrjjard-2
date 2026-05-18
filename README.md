@@ -1,8 +1,8 @@
 # Ruben Saulog
-**Call me Ravi.** I'm an ML engineer focused on mechanistic interpretability. Building towards a career with alignment research.
+**I'm Ravi.** I'm an ML engineer focused on mechanistic interpretability. Building towards a career with alignment research.
 
 **What I work on.** I've explored a variety of fields, although I'm mainly focused on mech interp at the moment. Recent work:
-- **Mechanistic interpretability** — currently studying how small transformers represent recurrence (Fibonacci-style sequence prediction). [mechinterp-minis](https://github.com/vorrjjard-2/mechinterp-minis) collects linear probes and other small experiments.
+- **Mechanistic interpretability** — currently studying how small transformers represent recurrence (more specifically, Fibonacci-style sequence prediction, one of Neel Nanda's open problems). [mechinterp-minis](https://github.com/vorrjjard-2/mechinterp-minis) is my repo for small experiments.
 - **Independent / Lab Research** - also working in my uni's laboratory exploring both diagnosis and interpretability directions for tuberculosis diagnosis in Philippine hospitals. [tb-classifier](https://github.com/vorrjjard-2/tb-classifier)
 - **Earlier** — time series forecasting with Temporal Fusion Transformers (demand sensing with Shopee).
 
